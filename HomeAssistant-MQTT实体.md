@@ -1,5 +1,12 @@
 在NodeRED里生成HomeAssistant实体设备
 
+> HomeAssistant启动时会自动配置设备
+```yaml
+service: mqtt.publish
+data:
+  topic: homeassistant/status
+  payload: online
+```
 
 ## alarm_control_panel- 警报面板
 ```json
@@ -118,14 +125,3 @@
 
 }
 ```
-
-
-
-> HomeAssistant启动时会自动配置设备
-```yaml
-service: mqtt.publish
-data:
-  topic: homeassistant/status
-  payload: online
-```
-
