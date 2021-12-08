@@ -22,6 +22,13 @@ data:
 }
 ```
 
+## button- 按钮
+```json
+{
+
+}
+```
+
 ## camera- 摄像头
 ```json
 {
